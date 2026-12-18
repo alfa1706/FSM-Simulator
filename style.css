@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1100px; padding: 20px; font-family: "Segoe UI", system-ui, sans-serif; background: #eef2f6; color: #172b3a; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.1rem; }
+main { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 20px; align-items: start; }
+section { background: #fff; border: 1px solid #cbd5df; border-radius: 8px; padding: 16px; }
+textarea, input { width: 100%; padding: 10px; font: 1rem Consolas, monospace; border: 1px solid #9aabba; border-radius: 4px; }
+.hint { font-size: .85rem; color: #526777; }
+button { padding: 9px 14px; border: 0; border-radius: 4px; background: #175c8c; color: #fff; cursor: pointer; font: inherit; }
+button:disabled { opacity: .4; cursor: default; }
+button:focus-visible { outline: 3px solid #f2a900; }
+#diagram { overflow: auto; min-height: 220px; text-align: center; }
+.tombol { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+#pita { display: flex; flex-wrap: wrap; gap: 4px; }
+#pita span { border: 1px solid #9aabba; padding: 6px 12px; font-family: Consolas, monospace; }
+#pita .selesai { background: #dbe3ea; }
+#pita .berikut { background: #ffe066; }
+#status { font-weight: 600; }
+#status.accepted { color: #137333; font-size: 1.4rem; }
+#status.rejected, #error { color: #b3261e; }
+#status.rejected { font-size: 1.4rem; }
+@media (max-width: 760px) { main { grid-template-columns: minmax(0, 1fr); } }

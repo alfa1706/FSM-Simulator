@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FSM Simulator: DFA dan NFA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>FSM Simulator untuk DFA dan NFA</h1>
+  <main>
+    <section>
+      <h2>Definisi mesin</h2>
+      <textarea id="definisi" rows="14" spellcheck="false">states: q0,q1,q2
+alphabet: a,b
+start: q0
+accept: q2
+transitions:
+q0,a,q0
+q0,b,q0
+q0,b,q1
+q1,b,q2</textarea>
+      <p class="hint">Format transisi: asal,simbol,tujuan. Tulis eps atau ε untuk transisi epsilon.</p>
+      <button id="buat">Buat diagram</button>
+      <p id="error" role="alert"></p>
+    </section>
+    <section>
+      <h2>Diagram</h2>
+      <div id="diagram">Memuat diagram...</div>
+      <h2>Uji string</h2>
+      <input id="teks" value="aabb" aria-label="String uji" autocomplete="off">
+      <div class="tombol">
+        <button id="start">Start / Reset</button>
+        <button id="back" disabled>Step Backward</button>
+        <button id="next" disabled>Step Forward</button>
+        <button id="run" disabled>Run All</button>
+      </div>
+      <div id="pita"></div>
+      <p id="status" aria-live="polite">Tekan Start untuk memulai.</p>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@viz-js/viz@3.11.0/lib/viz-standalone.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
